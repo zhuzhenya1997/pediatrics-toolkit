@@ -1,0 +1,6 @@
+{
+  "name": "儿科临床工具箱",
+  "description": "一个为儿科医生设计的综合医学计算工具，提供生长发育评估、补液计算、急危重症评分等核心功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
